@@ -10,19 +10,15 @@ I own this repo called ALTR32. I formerly owned a repo called [happylove32c](htt
 
 I can copy all the repos from the other account, but they're quite old, and I need a fresh start. Now that the link for the other one is available, you can check it out. I have some interesting works there that I think will be nice for you to do. So check out the new channel.
 
-
-## PROJECT
-This session will be actively updated pending when i start new works here.
-
-| Project | Status | Description |
-| [Brutalist Rainmeter Desktop Widget](https://github.com/ALTR32/brutalist_rainmeter_theme) | Pending | A simple brutalist design of my idea of rainmeter widgets.
-
-
-This 
-
 [ALTR32](https://github.com/ALTR32) is around and alive, ready for work and ready to learn.
 
 Thanks for your support and patronage.
+
+## Projects
+
+| Project | Status | Description |
+|---------|--------|-------------|
+| [Brutalist Rainmeter Desktop Widget](https://github.com/ALTR32/brutalist_rainmeter_theme) | Pending | A simple brutalist design of my idea of Rainmeter widgets. |
 
 ## Contact
 
