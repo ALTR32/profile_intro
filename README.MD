@@ -20,7 +20,7 @@ This section will be actively updated pending when i start new works here.
 
 | Project | Status | Description |
 |---------|--------|-------------|
-| [Brutalist Rainmeter Desktop Widget](https://github.com/ALTR32/brutalist_rainmeter_theme) | Pending | A simple brutalist design of my idea of Rainmeter widgets. |
+| [Brutalist Rainmeter Desktop Widget](https://github.com/ALTR32/brutalist_rainmeter_theme) | Completed | A simple brutalist design of my idea of Rainmeter widgets. |
 
 ## Contact
 
